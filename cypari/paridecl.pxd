@@ -3028,7 +3028,6 @@ cdef extern from *:     # PARI headers already included by types.pxd
     GEN     ZX_deflate_max(GEN x, long *m)
     long    RgX_degree(GEN x, long v)
     GEN     RgX_integ(GEN x)
-    GEN     bitprecision0(GEN x, long n)
     GEN     ceil_safe(GEN x)
     GEN     ceilr(GEN x)
     GEN     centerlift(GEN x)
